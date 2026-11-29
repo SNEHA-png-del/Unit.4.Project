@@ -1,5 +1,5 @@
 # Student Academic Management System (Unit 4 OOP Mini Project)
-Sanjivani University | Sneha Pawar
+Sanjivani University | 2126UMLF1127 Sneha Pawar
 
 Object-oriented Python application using abstraction, inheritance, encapsulation, polymorphism, CSV/TXT file persistence, and exception handling[cite: 2].
 
